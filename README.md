@@ -34,6 +34,16 @@ An interactive Streamlit application is developed to allow users to upload test 
 
 
 
+
+\### Dataset Source
+
+The Dry Bean Dataset was obtained from the UCI Machine Learning Repository.
+
+Official source: https://archive.ics.uci.edu/dataset/602/dry+bean+dataset
+
+\---
+
+
 \## 2. Dataset Description
 
 
